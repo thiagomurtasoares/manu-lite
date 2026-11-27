@@ -1,13 +1,12 @@
-# 🤖 Manu (versão simples)
+# 🤖 Manu (versão self-hosted)
 
-Uma versão enxuta da **Manu** — assistente de IA pessoal que roda em cima do
+A versão **self-hosted** da **Manu** — assistente de IA pessoal que roda em cima do
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) (open source) —
 e um [escritório visual](./escritorio-ia) pra ver ela trabalhando ao vivo.
 
-Isso **não** é o produto completo da GuildaHub. Tem uma versão bem simples
-do time (Giovana, Thiago, Leonardo, Rafael, Mel e Dudu), mas sem voz, sem
-orquestração automática entre eles, sem instalador de 1 clique, sem suporte.
-É a Manu no básico, pra rodar no seu próprio servidor.
+Essa versão self-hosted tem o time (Giovana, Thiago, Leonardo, Rafael, Mel e
+Dudu), mas sem voz, sem orquestração automática entre eles, sem instalador de
+1 clique e sem suporte — você sobe e mantém no seu próprio servidor.
 
 ## O que tem neste repo
 
@@ -49,7 +48,7 @@ Prefere fazer na mão? Segue o guia oficial do
 Sobre o `team/`: são arquivos simples que a própria Manu lê quando o assunto
 é claramente de um deles (ex: pergunta de código → ela lê `leonardo-dev.md`
 e responde nesse papel). Não tem orquestração automática nem delegação real
-entre eles — é bem mais rústico que o produto completo.
+entre eles.
 
 ## Quer ver ela trabalhando?
 
@@ -57,9 +56,9 @@ Depois de instalar a Manu acima, suba o [`escritorio-ia/`](./escritorio-ia)
 — um escritório em pixel art que lê o Hermes ao vivo e mostra cada
 conversa/ferramenta acontecendo em tempo real.
 
-## Quer o pacote completo?
+## Quer a versão com orquestração automática e instalação pronta?
 
-Essas versões são só a ponta do iceberg. O produto de verdade da GuildaHub tem:
+A GuildaHub também tem:
 
 - 🧑‍💻 O time de verdade, com **orquestração automática** — a Manu delega
   a tarefa pro especialista certo sozinha, sem você precisar pedir
